@@ -1,0 +1,238 @@
+<!DOCTYPE html><html lang="pt"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lógica Condicional dos Perfis</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet"/>
+<script src="https://d3js.org/d3.v7.min.js"></script>
+<script src="https://picture-search.skywork.ai/aippt/static/tailwindcss.com"></script><style>
+        body {width: 1280px; min-height: 720px; overflow: hidden; margin: 0;
+            padding: 0;}
+        .slide {
+            width: 1280px;
+            min-height: 720px;
+            position: relative;
+        }
+        .title-text {
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        .card {
+            backdrop-filter: blur(5px);
+            background-color: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+        .accent-line {
+            height: 4px;
+            background: linear-gradient(90deg, #FF9999, #98D7C2);
+        }
+        .profile-tag {
+            border-radius: 20px;
+            padding: 4px 12px;
+            font-size: 14px;
+            font-weight: bold;
+            display: inline-block;
+            margin-right: 8px;
+        }
+        .profile-acelerado {
+            background-color: rgba(255, 153, 153, 0.2);
+            color: #FF9999;
+            border: 1px solid #FF9999;
+        }
+        .profile-resistente {
+            background-color: rgba(153, 204, 255, 0.2);
+            color: #99CCFF;
+            border: 1px solid #99CCFF;
+        }
+        .profile-hormonal {
+            background-color: rgba(204, 153, 255, 0.2);
+            color: #CC99FF;
+            border: 1px solid #CC99FF;
+        }
+        .profile-iniciante {
+            background-color: rgba(153, 255, 153, 0.2);
+            color: #99FF99;
+            border: 1px solid #99FF99;
+        }
+    
+html {
+    overflow: hidden;
+}</style>
+</head>
+<body>
+<div class="slide bg-gradient-to-br from-purple-900 to-indigo-900 flex flex-col p-10" style=" overflow: hidden;">
+<!-- Title Section -->
+<div class="mb-4">
+<h1 class="title-text text-4xl font-bold text-white mb-2">Lógica Condicional dos Perfis</h1>
+<div class="accent-line w-1/3 mb-2"></div>
+<p class="text-xl text-gray-200">Como as combinações de respostas determinam o perfil metabólico</p>
+</div>
+<!-- Main Content -->
+<div class="flex flex-1">
+<!-- Left Column - Decision Logic -->
+<div class="w-1/2 pr-6">
+<div class="card rounded-lg p-5 h-full">
+<h3 class="text-xl font-semibold text-white mb-3">Perguntas do Formulário</h3>
+<ul class="space-y-2 text-gray-200">
+<li class="flex items-start">
+<i class="fas fa-question-circle text-pink-300 mt-1 mr-3"></i>
+<span>1. Qual o seu cronotipo natural?</span>
+</li>
+<li class="flex items-start">
+<i class="fas fa-question-circle text-pink-300 mt-1 mr-3"></i>
+<span>2. Qual sua fase hormonal atual?</span>
+</li>
+<li class="flex items-start">
+<i class="fas fa-question-circle text-pink-300 mt-1 mr-3"></i>
+<span>3. Quantas dietas você já fez nos últimos 5 anos?</span>
+</li>
+<li class="flex items-start">
+<i class="fas fa-question-circle text-pink-300 mt-1 mr-3"></i>
+<span>4. Qual é seu estilo de vida atual?</span>
+</li>
+<li class="flex items-start">
+<i class="fas fa-question-circle text-pink-300 mt-1 mr-3"></i>
+<span>5. Qual seu objetivo atual?</span>
+</li>
+</ul>
+<div class="mt-4">
+<h3 class="text-xl font-semibold text-white mb-2">Base de Dados</h3>
+<p class="text-gray-200 text-sm">A Calculadora Metabólica™ analisa mais de 10.000 combinações de respostas:</p>
+<ul class="mt-1 text-gray-200 text-sm">
+<li class="flex items-center">
+<i class="fas fa-check-circle text-green-300 mr-2"></i>
+<span>Cronotipo e ritmos circadianos</span>
+</li>
+<li class="flex items-center">
+<i class="fas fa-check-circle text-green-300 mr-2"></i>
+<span>Alterações hormonais naturais</span>
+</li>
+<li class="flex items-center">
+<i class="fas fa-check-circle text-green-300 mr-2"></i>
+<span>Histórico de dietas</span>
+</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Right Column - Profiles and Decision Tree -->
+<div class="w-1/2 pl-6">
+<div class="card rounded-lg p-5 mb-3">
+<h3 class="text-xl font-semibold text-white mb-2">Perfis Metabólicos</h3>
+<div class="grid grid-cols-2 gap-3">
+<div class="flex items-center">
+<span class="profile-tag profile-acelerado">Perfil 1</span>
+<span>Acelerado</span>
+</div>
+<div class="flex items-center">
+<span class="profile-tag profile-resistente">Perfil 2</span>
+<span>Resistente</span>
+</div>
+<div class="flex items-center">
+<span class="profile-tag profile-hormonal">Perfil 3</span>
+<span>Hormonal</span>
+</div>
+<div class="flex items-center">
+<span class="profile-tag profile-iniciante">Perfil 4</span>
+<span>Iniciante</span>
+</div>
+</div>
+</div>
+<div class="card rounded-lg p-5">
+<div class="flex justify-between items-center mb-2">
+<h3 class="text-xl font-semibold text-white">Exemplo de Lógica Condicional</h3>
+<i class="fas fa-code-branch text-yellow-300 text-xl"></i>
+</div>
+<div class="h-40 w-full" id="decision-tree"></div>
+</div>
+</div>
+</div>
+</div>
+<script>
+        // Simple D3.js visualization for decision tree
+        const width = 450;
+        const height = 160;
+        
+        const svg = d3.select("#decision-tree")
+            .append("svg")
+            .attr("width", width)
+            .attr("height", height);
+            
+        // Define the nodes
+        const nodes = [
+            { id: "start", label: "Respostas", x: 70, y: 40, type: "start" },
+            { id: "q1", label: "Cronotipo", x: 170, y: 20, type: "question" },
+            { id: "q2", label: "Hormonal", x: 170, y: 80, type: "question" },
+            { id: "q3", label: "Dietas", x: 170, y: 140, type: "question" },
+            { id: "a1", label: "Matutino", x: 270, y: 20, type: "answer" },
+            { id: "a2", label: "Pré-Menopausa", x: 270, y: 80, type: "answer" },
+            { id: "a3", label: "Poucas dietas", x: 270, y: 140, type: "answer" },
+            { id: "p1", label: "Perfil 1", x: 370, y: 20, type: "profile" },
+            { id: "p2", label: "Perfil 2", x: 370, y: 80, type: "profile" },
+            { id: "p3", label: "Perfil 3", x: 370, y: 140, type: "profile" }
+        ];
+        
+        // Define the links
+        const links = [
+            { source: "start", target: "q1" },
+            { source: "start", target: "q2" },
+            { source: "start", target: "q3" },
+            { source: "q1", target: "a1" },
+            { source: "q2", target: "a2" },
+            { source: "q3", target: "a3" },
+            { source: "a1", target: "p1" },
+            { source: "a2", target: "p2" },
+            { source: "a3", target: "p3" }
+        ];
+        
+        // Draw the links
+        svg.selectAll(".link")
+            .data(links)
+            .enter()
+            .append("path")
+            .attr("class", "link")
+            .attr("d", d => {
+                const sourceNode = nodes.find(n => n.id === d.source);
+                const targetNode = nodes.find(n => n.id === d.target);
+                return `M${sourceNode.x},${sourceNode.y} C${(sourceNode.x + targetNode.x)/2},${sourceNode.y} ${(sourceNode.x + targetNode.x)/2},${targetNode.y} ${targetNode.x},${targetNode.y}`;
+            })
+            .style("fill", "none")
+            .style("stroke", "#FF9999")
+            .style("stroke-width", 2);
+            
+        // Draw the nodes
+        const nodeGroups = svg.selectAll(".node")
+            .data(nodes)
+            .enter()
+            .append("g")
+            .attr("class", "node")
+            .attr("transform", d => `translate(${d.x},${d.y})`);
+            
+        nodeGroups.append("circle")
+            .attr("r", d => d.type === "start" ? 25 : 20)
+            .style("fill", d => {
+                if (d.type === "start") return "rgba(255, 153, 153, 0.3)";
+                if (d.type === "question") return "rgba(153, 204, 255, 0.3)";
+                if (d.type === "answer") return "rgba(204, 153, 255, 0.3)";
+                return "rgba(153, 255, 153, 0.3)";
+            })
+            .style("stroke", d => {
+                if (d.type === "start") return "#FF9999";
+                if (d.type === "question") return "#99CCFF";
+                if (d.type === "answer") return "#CC99FF";
+                return "#99FF99";
+            })
+            .style("stroke-width", 2);
+            
+        nodeGroups.append("text")
+            .text(d => d.label)
+            .attr("text-anchor", "middle")
+            .attr("dy", d => d.type === "start" ? 5 : 40)
+            .style("fill", "white")
+            .style("font-size", "12px");
+    </script>
+
+</body></html>

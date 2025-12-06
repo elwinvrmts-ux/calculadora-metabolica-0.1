@@ -1,0 +1,172 @@
+<!DOCTYPE html><html lang="pt"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Fundamentos da Crononutrição</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet"/>
+<script src="https://d3js.org/d3.v7.min.js"></script>
+<script src="https://picture-search.skywork.ai/aippt/static/tailwindcss.com"></script><style>
+        body {width: 1280px; min-height: 720px; margin: 0;
+            padding: 0;}
+        .slide {
+            width: 1280px;
+            min-height: 720px;
+            position: relative;
+        }
+        .title-text {
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        .card {
+            backdrop-filter: blur(5px);
+            background-color: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+        .accent-line {
+            height: 4px;
+            background: linear-gradient(90deg, #FF9999, #98D7C2);
+        }
+    </style>
+</head>
+<body>
+<div class="slide bg-gradient-to-br from-purple-900 to-indigo-900 flex flex-col p-10">
+<!-- Title Section -->
+<div class="mb-8">
+<h1 class="title-text text-4xl font-bold text-white mb-2">Fundamentos da Crononutrição</h1>
+<div class="accent-line w-1/3 mb-4"></div>
+<p class="text-xl text-gray-200">Como o ritmo circadiano e os horários das refeições influenciam diretamente o metabolismo</p>
+</div>
+<!-- Main Content -->
+<div class="flex flex-1">
+<!-- Left Column -->
+<div class="w-1/2 pr-6 flex flex-col justify-center">
+<div class="card rounded-lg p-6 mb-6">
+<div class="flex items-center mb-3">
+<i class="fas fa-clock text-2xl text-pink-300 mr-3"></i>
+<h3 class="text-xl font-semibold text-white">Ritmo Circadiano</h3>
+</div>
+<p class="text-gray-200">Relógio biológico de 24 horas que regula diversas funções corporais, incluindo o metabolismo</p>
+</div>
+<div class="card rounded-lg p-6 mb-6">
+<div class="flex items-center mb-3">
+<i class="fas fa-utensils text-2xl text-green-300 mr-3"></i>
+<h3 class="text-xl font-semibold text-white">Timing Nutricional</h3>
+</div>
+<p class="text-gray-200">O momento da ingestão alimentar é tão crucial quanto a qualidade e quantidade dos alimentos</p>
+</div>
+</div>
+<!-- Right Column -->
+<div class="w-1/2 pl-6 flex flex-col justify-center">
+<div class="card rounded-lg p-6 mb-6">
+<div class="flex items-center mb-3">
+<i class="fas fa-fire-alt text-2xl text-yellow-300 mr-3"></i>
+<h3 class="text-xl font-semibold text-white">Queima de Gordura</h3>
+</div>
+<p class="text-gray-200">Alinhar os horários das refeições e do jejum com o cronotipo individual pode otimizar a queima de gordura</p>
+</div>
+<div class="card rounded-lg p-6">
+<div class="flex items-center mb-3">
+<i class="fas fa-chart-line text-2xl text-blue-300 mr-3"></i>
+<h3 class="text-xl font-semibold text-white">Aceleração Metabólica</h3>
+</div>
+<p class="text-gray-200">Estudos mostram que seguir os ritmos biológicos pode acelerar a queima de gordura em até 3 vezes</p>
+</div>
+</div>
+</div>
+<!-- Bottom Section - Visual Representation -->
+<div class="mt-8 flex justify-center items-center">
+<div class="w-full h-16 relative" id="circadian-cycle">
+<!-- D3.js will render a simple circadian rhythm visualization here -->
+</div>
+</div>
+</div>
+<script>
+        // Simple D3.js visualization for circadian rhythm
+        const width = 1000;
+        const height = 60;
+        
+        const svg = d3.select("#circadian-cycle")
+            .append("svg")
+            .attr("width", width)
+            .attr("height", height);
+            
+        // Create gradient for day/night cycle
+        const defs = svg.append("defs");
+        const gradient = defs.append("linearGradient")
+            .attr("id", "day-night-gradient")
+            .attr("x1", "0%")
+            .attr("x2", "100%")
+            .attr("y1", "0%")
+            .attr("y2", "0%");
+            
+        gradient.append("stop")
+            .attr("offset", "0%")
+            .attr("stop-color", "#2E1A47")
+            .attr("stop-opacity", 0.8);
+            
+        gradient.append("stop")
+            .attr("offset", "50%")
+            .attr("stop-color", "#FF9999")
+            .attr("stop-opacity", 0.8);
+            
+        gradient.append("stop")
+            .attr("offset", "100%")
+            .attr("stop-color", "#2E1A47")
+            .attr("stop-opacity", 0.8);
+        
+        // Draw the cycle
+        svg.append("rect")
+            .attr("x", 0)
+            .attr("y", 10)
+            .attr("width", width)
+            .attr("height", 40)
+            .attr("rx", 20)
+            .attr("ry", 20)
+            .style("fill", "url(#day-night-gradient)");
+            
+        // Add labels
+        svg.append("text")
+            .attr("x", 50)
+            .attr("y", 35)
+            .attr("text-anchor", "middle")
+            .attr("fill", "white")
+            .style("font-size", "14px")
+            .text("Noite");
+            
+        svg.append("text")
+            .attr("x", width/2)
+            .attr("y", 35)
+            .attr("text-anchor", "middle")
+            .attr("fill", "white")
+            .style("font-size", "14px")
+            .text("Dia");
+            
+        svg.append("text")
+            .attr("x", width-50)
+            .attr("y", 35)
+            .attr("text-anchor", "middle")
+            .attr("fill", "white")
+            .style("font-size", "14px")
+            .text("Noite");
+            
+        // Add meal time indicator
+        svg.append("circle")
+            .attr("cx", width/2)
+            .attr("cy", 35)
+            .attr("r", 8)
+            .style("fill", "#98D7C2");
+            
+        // Add text for meal time
+        svg.append("text")
+            .attr("x", width/2)
+            .attr("y", 55)
+            .attr("text-anchor", "middle")
+            .attr("fill", "white")
+            .style("font-size", "12px")
+            .text("Refeição");
+    </script>
+
+</body></html>

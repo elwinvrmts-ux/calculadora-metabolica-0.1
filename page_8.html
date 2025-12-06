@@ -1,0 +1,151 @@
+<!DOCTYPE html><html lang="pt"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Implementação e Benefícios</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet"/>
+<script src="https://d3js.org/d3.v7.min.js"></script>
+<script src="https://picture-search.skywork.ai/aippt/static/tailwindcss.com"></script><style>
+        body {width: 1280px; min-height: 720px; overflow: hidden; margin: 0;
+            padding: 0;}
+        .slide {
+            width: 1280px;
+            min-height: 720px;
+            position: relative;
+        }
+        .title-text {
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        .card {
+            backdrop-filter: blur(5px);
+            background-color: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+        .accent-line {
+            height: 4px;
+            background: linear-gradient(90deg, #FF9999, #98D7C2);
+        }
+        .benefit-item {
+            transition: all 0.3s ease;
+        }
+        .benefit-item:hover {
+            transform: translateX(10px);
+        }
+        .implementation-step {
+            position: relative;
+            padding-left: 30px;
+        }
+        .implementation-step:before {
+            content: "";
+            position: absolute;
+            left: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 20px;
+            height: 20px;
+            background-color: #FF9999;
+            border-radius: 50%;
+        }
+        .implementation-step:after {
+            content: "";
+            position: absolute;
+            left: 10px;
+            top: 100%;
+            height: calc(100% - 10px);
+            width: 2px;
+            background-color: #FF9999;
+        }
+        .implementation-step:last-child:after {
+            display: none;
+        }
+    
+html {
+    overflow: hidden;
+}</style>
+</head>
+<body>
+<div class="slide bg-gradient-to-br from-purple-900 to-indigo-900 flex flex-col p-10" style=" overflow: hidden;">
+<!-- Title Section -->
+<div class="mb-4">
+<h1 class="title-text text-4xl font-bold text-white mb-2">Implementação e Benefícios</h1>
+<div class="accent-line w-1/3 mb-2"></div>
+<p class="text-xl text-gray-200">Como o formulário otimiza a queima de gordura em até 3x</p>
+</div>
+<!-- Main Content -->
+<div class="flex flex-1">
+<!-- Left Column - Implementation -->
+<div class="w-1/2 pr-6">
+<div class="card rounded-lg p-5 h-full">
+<div class="flex items-center mb-3">
+<i class="fas fa-cogs text-2xl text-pink-300 mr-3"></i>
+<h3 class="text-2xl font-semibold text-white">Processo de Implementação</h3>
+</div>
+<div class="space-y-4">
+<div class="implementation-step pb-3">
+<h4 class="text-lg font-medium text-pink-300 mb-1">Passo 1: Perfil Metabólico</h4>
+<p class="text-gray-200">Identificação do perfil através de 5 perguntas sobre cronotipo e estilo de vida</p>
+</div>
+<div class="implementation-step pb-3">
+<h4 class="text-lg font-medium text-pink-300 mb-1">Passo 2: Análise Personalizada</h4>
+<p class="text-gray-200">A Calculadora gera um plano de horários personalizado</p>
+</div>
+<div class="implementation-step pb-3">
+<h4 class="text-lg font-medium text-pink-300 mb-1">Passo 3: Protocolo de Choque</h4>
+<p class="text-gray-200">Ativação imediata do Protocolo de Choque Metabólico</p>
+</div>
+<div class="implementation-step">
+<h4 class="text-lg font-medium text-pink-300 mb-1">Passo 4: Monitoramento</h4>
+<p class="text-gray-200">Acompanhamento contínuo e ajustes conforme necessário</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Column - Benefits -->
+<div class="w-1/2 pl-6 flex flex-col">
+<div class="card rounded-lg p-5 mb-3 flex-1">
+<div class="flex items-center mb-3">
+<i class="fas fa-award text-2xl text-green-300 mr-3"></i>
+<h3 class="text-2xl font-semibold text-white">Benefícios</h3>
+</div>
+<div class="space-y-2">
+<div class="benefit-item flex items-center">
+<i class="fas fa-fire-alt text-yellow-300 mr-3"></i>
+<p class="text-gray-200">Aceleração da queima de gordura em até 3 vezes</p>
+</div>
+<div class="benefit-item flex items-center">
+<i class="fas fa-clock text-yellow-300 mr-3"></i>
+<p class="text-gray-200">Respeito aos ritmos biológicos únicos de cada mulher</p>
+</div>
+<div class="benefit-item flex items-center">
+<i class="fas fa-bullseye text-yellow-300 mr-3"></i>
+<p class="text-gray-200">Precisão na timing nutrition para resultados otimizados</p>
+</div>
+<div class="benefit-item flex items-center">
+<i class="fas fa-chart-line text-yellow-300 mr-3"></i>
+<p class="text-gray-200">Melhoria da sensibilidade metabólica</p>
+</div>
+<div class="benefit-item flex items-center">
+<i class="fas fa-heart text-yellow-300 mr-3"></i>
+<p class="text-gray-200">Opção de recebimento do plano por e-mail</p>
+</div>
+</div>
+</div>
+<!-- Image and Final Callout -->
+<div class="flex items-center justify-between">
+<div class="card rounded-lg p-3 w-2/3">
+<h4 class="text-lg font-medium text-white mb-1">Seu Corpo, Seus Ritmos</h4>
+<p class="text-gray-200 text-sm">A personalização é a chave para resultados eficazes</p>
+</div>
+<div class="w-1/3 flex justify-center">
+<img alt="Mulher saudável" class="h-28 rounded-lg shadow-lg" src="https://picture-search.skywork.ai/aippt/image/sheet/508de825df84e9ccc2f945cd716974fa.jpg" data-sk-source-container="img" data-sk-source-url="https://br.freepik.com/fotos-gratis/mulheres-em-forma-que-preferem-um-estilo-de-vida-saudavel_11342124.htm" data-sk-source-id="1997398897349488641"/>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+</body></html>

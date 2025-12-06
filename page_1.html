@@ -1,0 +1,114 @@
+<!DOCTYPE html><html lang="pt"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Calculadora de Emergência Metabólica™</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet"/>
+<script src="https://picture-search.skywork.ai/aippt/static/tailwindcss.com"></script><style>
+        body {width: 1280px; height: 720px; margin: 0;
+            padding: 0;}
+        .slide {
+            width: 1280px;
+            height: 720px;
+            position: relative;
+            background: linear-gradient(135deg, #2E1A47 0%, #1A1A2E 100%);
+            color: white;
+            font-family: 'Montserrat', sans-serif;
+        }
+        .profile-box {
+            border-radius: 12px;
+            padding: 15px;
+            transition: all 0.3s ease;
+        }
+        .profile-box:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        .pulse {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+            }
+            50% {
+                transform: scale(1.05);
+            }
+            100% {
+                transform: scale(1);
+            }
+        }
+        .circle-decoration {
+            border-radius: 50%;
+            position: absolute;
+            opacity: 0.1;
+            z-index: 0;
+        }
+    </style>
+</head>
+<body>
+<div class="slide flex flex-col items-center justify-center relative overflow-hidden">
+<!-- Decorative circles -->
+<div class="circle-decoration bg-pink-300" style="width: 300px; height: 300px; top: -100px; right: -100px;"></div>
+<div class="circle-decoration bg-green-300" style="width: 200px; height: 200px; bottom: -50px; left: -50px;"></div>
+<div class="circle-decoration bg-yellow-200" style="width: 150px; height: 150px; top: 50%; right: 10%;"></div>
+<!-- Main content -->
+<div class="z-10 text-center px-8 max-w-4xl">
+<!-- Title with icon -->
+<div class="mb-2 flex items-center justify-center">
+<i class="fas fa-calculator text-pink-300 text-4xl mr-4"></i>
+<h1 class="text-6xl font-bold tracking-tight">Calculadora de Emergência Metabólica™</h1>
+</div>
+<!-- Subtitle -->
+<p class="text-2xl mb-10 text-yellow-100">Seu plano personalizado para acelerar o emagrecimento</p>
+<!-- Visual representation of the 4 profiles -->
+<div class="flex justify-center space-x-6 mb-12">
+<div class="profile-box bg-pink-700 bg-opacity-30 border border-pink-400 pulse">
+<div class="text-pink-300 text-4xl mb-2"><i class="fas fa-sun"></i></div>
+<p class="text-lg font-medium">Perfil 1</p>
+<p class="text-sm opacity-80">Acelerado</p>
+</div>
+<div class="profile-box bg-blue-700 bg-opacity-30 border border-blue-400">
+<div class="text-blue-300 text-4xl mb-2"><i class="fas fa-moon"></i></div>
+<p class="text-lg font-medium">Perfil 2</p>
+<p class="text-sm opacity-80">Resistente</p>
+</div>
+<div class="profile-box bg-purple-700 bg-opacity-30 border border-purple-400">
+<div class="text-purple-300 text-4xl mb-2"><i class="fas fa-venus"></i></div>
+<p class="text-lg font-medium">Perfil 3</p>
+<p class="text-sm opacity-80">Hormonal</p>
+</div>
+<div class="profile-box bg-green-700 bg-opacity-30 border border-green-400">
+<div class="text-green-300 text-4xl mb-2"><i class="fas fa-seedling"></i></div>
+<p class="text-lg font-medium">Perfil 4</p>
+<p class="text-sm opacity-80">Iniciante</p>
+</div>
+</div>
+<!-- Features -->
+<div class="flex justify-center space-x-8 mb-8">
+<div class="flex items-center">
+<i class="fas fa-clock text-green-300 text-xl mr-2"></i>
+<span>7 Horários de Refeição</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-hourglass-half text-green-300 text-xl mr-2"></i>
+<span>3 Janelas de Jejum</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-rocket text-green-300 text-xl mr-2"></i>
+<span>Protocolo de Choque</span>
+</div>
+<div class="flex items-center">
+<i class="fas fa-fire text-green-300 text-xl mr-2"></i>
+<span>Horários de Ouro</span>
+</div>
+</div>
+<!-- Tagline -->
+<p class="text-xl text-yellow-100 mt-4">Descubra seus ritmos únicos e acelere sua queima de gordura em até 3x</p>
+</div>
+<!-- Date -->
+<div class="absolute bottom-8 right-8 text-gray-400">
+<p>2025-12-07</p>
+</div>
+</div>
+
+</body></html>

@@ -1,0 +1,140 @@
+<!DOCTYPE html><html lang="pt"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Apresentação Automática dos Resultados</title>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet"/>
+<script src="https://picture-search.skywork.ai/aippt/static/tailwindcss.com"></script><style>
+        body {width: 1280px; min-height: 720px; margin: 0;
+            padding: 0;}
+        .slide {
+            width: 1280px;
+            min-height: 720px;
+            position: relative;
+        }
+        .title-text {
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+        }
+        .card {
+            backdrop-filter: blur(5px);
+            background-color: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+        .accent-line {
+            height: 4px;
+            background: linear-gradient(90deg, #FF9999, #98D7C2);
+        }
+        .result-mockup {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+        }
+        .highlight-text {
+            background: linear-gradient(90deg, #FF9999, #98D7C2);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .email-field {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            border-radius: 30px;
+        }
+    </style>
+</head>
+<body>
+<div class="slide bg-gradient-to-br from-purple-900 to-indigo-900 flex flex-col p-10">
+<!-- Title Section -->
+<div class="mb-6">
+<h1 class="title-text text-4xl font-bold text-white mb-2">Apresentação Automática dos Resultados</h1>
+<div class="accent-line w-1/3 mb-3"></div>
+<p class="text-xl text-gray-200">Entrega imediata do plano personalizado com horários de ouro, copy motivacional e opção de captura de e-mail</p>
+</div>
+<!-- Main Content -->
+<div class="flex flex-1">
+<!-- Left Column - Features -->
+<div class="w-1/3 pr-6 flex flex-col justify-center space-y-4">
+<div class="card rounded-lg p-4">
+<div class="flex items-center mb-2">
+<i class="fas fa-bolt text-2xl text-yellow-300 mr-3"></i>
+<h3 class="text-xl font-semibold text-white">Entrega Imediata</h3>
+</div>
+<p class="text-gray-200">Resultado gerado e exibido imediatamente na tela da usuária</p>
+</div>
+<div class="card rounded-lg p-4">
+<div class="flex items-center mb-2">
+<i class="fas fa-heart text-2xl text-pink-300 mr-3"></i>
+<h3 class="text-xl font-semibold text-white">Copy Motivacional</h3>
+</div>
+<p class="text-gray-200">Mensagem personalizada reforçando a eficácia do método</p>
+</div>
+<div class="card rounded-lg p-4">
+<div class="flex items-center mb-2">
+<i class="fas fa-envelope text-2xl text-green-300 mr-3"></i>
+<h3 class="text-xl font-semibold text-white">Captura de E-mail</h3>
+</div>
+<p class="text-gray-200">Opção de receber o plano em PDF por e-mail (opcional)</p>
+</div>
+</div>
+<!-- Right Column - Result Mockup -->
+<div class="w-2/3 pl-6">
+<div class="result-mockup h-full p-6 flex flex-col">
+<div class="mb-4">
+<h2 class="text-2xl font-bold highlight-text mb-2">✅ Resultado da sua Calculadora Metabólica™:</h2>
+<p class="text-lg text-gray-200 mb-1">Você se encaixa no Perfil 1 – Vespertino, Reprodutiva, Estilo ativo</p>
+</div>
+<div class="grid grid-cols-2 gap-4 mb-4">
+<div class="flex items-start">
+<i class="fas fa-utensils text-pink-300 text-xl mt-1 mr-3"></i>
+<div>
+<h4 class="text-white font-semibold">Seus 7 Horários de Refeição:</h4>
+<p class="text-gray-200">6h30, 9h30, 12h, 15h30, 18h, 20h30, 22h30</p>
+</div>
+</div>
+<div class="flex items-start">
+<i class="fas fa-hourglass-half text-green-300 text-xl mt-1 mr-3"></i>
+<div>
+<h4 class="text-white font-semibold">Suas 3 Janelas de Jejum:</h4>
+<p class="text-gray-200">10h30, 16h30, 21h</p>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4 mb-4">
+<div class="flex items-start">
+<i class="fas fa-rocket text-yellow-300 text-xl mt-1 mr-3"></i>
+<div>
+<h4 class="text-white font-semibold">Início do Protocolo:</h4>
+<p class="text-gray-200">Próxima segunda-feira, às 6h30</p>
+</div>
+</div>
+<div class="flex items-start">
+<i class="fas fa-fire text-red-400 text-xl mt-1 mr-3"></i>
+<div>
+<h4 class="text-white font-semibold">Seus Horários de Ouro:</h4>
+<p class="text-gray-200">9h30, 15h30, 21h</p>
+</div>
+</div>
+</div>
+<div class="mt-auto">
+<p class="text-lg text-center text-white italic">
+                            &#34;Seus ritmos únicos — seguir esses horários acelera a queima em até <span class="highlight-text font-bold">3x</span>&#34;
+                        </p>
+</div>
+<div class="flex justify-center mt-4">
+<div class="email-field px-4 py-2 flex items-center">
+<i class="fas fa-envelope text-gray-300 mr-2"></i>
+<input class="bg-transparent border-none text-white placeholder-gray-400" placeholder="seu@email.com" type="email"/>
+<button class="bg-gradient-to-r from-pink-500 to-green-400 text-white px-4 py-1 rounded-full text-sm font-bold">
+                                Enviar PDF
+                            </button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+</body></html>
